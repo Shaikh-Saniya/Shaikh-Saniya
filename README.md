@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saniya%20Shaikh&fontSize=56&fontAlignY=38&desc=AI%20and%20Data%20Science%20Engineer%20-%20Backend%20Developer&descSize=20&descAlignY=60" width="100%" alt="Saniya Shaikh banner" />
 
 <a href="https://github.com/Shaikh-Saniya">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=720&lines=AI+%26+Data+Science+Engineering+Student;Building+AI-driven+systems+with+Python+%26+FastAPI;Computer+Vision+%7C+Anomaly+Detection+%7C+Graph+Analytics;Ex-Backend+Development+Intern" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=720&lines=AI+%26+Data+Science+Engineering+Student;Building+AI-driven+systems+with+Python+%26+FastAPI;Computer+Vision+%7C+Anomaly+Detection+%7C+Graph+Analytics;Software+Developer+%40+Nexcore+Alliance" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,20 +19,21 @@
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Shaikh-Saniya&label=Profile%20Views&color=7aa2f7&style=flat-square)
+<img src="https://komarev.com/ghpvc/?username=Shaikh-Saniya&label=Profile%20Views&color=7aa2f7&style=flat-square" alt="Profile Views" />
+
 </div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm an **AI & Data Science engineering student** based in **Mumbai, India**, with strong analytical and problem-solving skills and hands-on experience in **Python, Java, and backend development**. I enjoy building AI-driven systems involving **computer vision, anomaly detection, graph analytics, and route optimization**.
+I'm an **AI & Data Science engineering student** based in **Mumbai, India**, with strong analytical and problem-solving skills and hands-on experience in **Python, Java, and backend development**. I enjoy building practical solutions involving **computer vision, anomaly detection, graph analytics, and route optimization**.
 
-Academically driven, quick to learn, and passionate about turning innovative ideas into real-world solutions.
+Currently working as a **Software Developer at Nexcore Alliance**, contributing to web platform development, frontend improvements, testing, and debugging. Passionate about learning new technologies and building solutions that solve real-world problems.
 
 - 🎓 B.Tech in Artificial Intelligence & Data Science @ K. J. Somaiya Institute of Technology
-- 💼 Former Software Developer Intern @ ATOCONN System Labs (Spring Boot + Angular)
-- 🔭 Recently working on **VitaVoice**, **OptiRoute AI**, and **Maha-Track-AI**
+- 💼 Software Developer @ Nexcore Alliance | Former Software Developer Intern @ ATOCONN System Labs
+- 🔭 Working on AI-driven systems, backend development, computer vision, and full-stack applications.
 
 ---
 
@@ -54,6 +55,7 @@ Academically driven, quick to learn, and passionate about turning innovative ide
 ![NetworkX](https://img.shields.io/badge/NetworkX-7AA2F7?style=for-the-badge)
 ![InsightFace](https://img.shields.io/badge/InsightFace-7AA2F7?style=for-the-badge)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge)
 
 ### Backend & Databases
 
@@ -76,17 +78,16 @@ Academically driven, quick to learn, and passionate about turning innovative ide
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Shaikh-Saniya/Grid-Guard-AI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=Grid-Guard-AI&theme=tokyonight&hide_border=true" alt="Grid-Guard-AI" />
+      <a href="https://github.com/Shaikh-Saniya/GridGuard">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=GridGuard&theme=tokyonight&hide_border=true" alt="GridGuard AI" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Shaikh-Saniya/Corporate-fraud-detection-system">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=Corporate-fraud-detection-system&theme=tokyonight&hide_border=true" alt="Corporate-fraud-detection-system" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=Corporate-fraud-detection-system&theme=tokyonight&hide_border=true" alt="MCA21 Risk Intelligence" />
       </a>
     </td>
   </tr>
-
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Shaikh-Saniya/SmartDrishti-AI-Powered-Attendance-System">
@@ -94,21 +95,20 @@ Academically driven, quick to learn, and passionate about turning innovative ide
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Shaikh-Saniya/Delivery-route-optimizer">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=Delivery-route-optimizer&theme=tokyonight&hide_border=true" alt="Delivery-route-optimizer" />
+      <a href="https://github.com/Shaikh-Saniya/3D-RACING-DODGE-GAME">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=3D-RACING-DODGE-GAME&theme=tokyonight&hide_border=true" alt="3D Racing Dodge Game" />
       </a>
     </td>
   </tr>
-
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Shaikh-Saniya/VitaVoice">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=VitaVoice&theme=tokyonight&hide_border=true" alt="VitaVoice" />
+      <a href="https://github.com/Shaikh-Saniya/E-Commerce-Jewelry-with-AR-tryON">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=E-Commerce-Jewelry-with-AR-tryON&theme=tokyonight&hide_border=true" alt="Mahavir Gems" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Shaikh-Saniya/Maha-Track-AI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaikh-Saniya&repo=Maha-Track-AI&theme=tokyonight&hide_border=true" alt="Maha-Track-AI" />
+      <a href="https://github.com/Shaikh-Saniya">
+        <img src="https://github-readme-stats.vercel.app/api?username=Shaikh-Saniya&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub activity" />
       </a>
     </td>
   </tr>
@@ -118,13 +118,11 @@ Academically driven, quick to learn, and passionate about turning innovative ide
 
 | Project | What it does | Tech |
 |---|---|---|
-| **[GridGuard AI](https://github.com/Shaikh-Saniya/Grid-Guard-AI)** | IoT-based transformer predictive maintenance using an autoencoder: anomaly detection, thermal-stress analysis, and predictive alerts, with a real-time dashboard for health indicators and telemetry | Python, FastAPI, React, PostgreSQL, Docker, IoT, LSTM Autoencoder |
-| **[MCA21 Risk Intelligence](https://github.com/Shaikh-Saniya/Corporate-fraud-detection-system)** | Graph-based risk analysis that surfaces suspicious connections between companies, directors, and registered addresses; Louvain community detection uncovers potentially coordinated corporate networks | Python, FastAPI, NetworkX, Louvain, React, PostgreSQL |
-| **[SmartDrishti](https://github.com/Shaikh-Saniya/SmartDrishti-AI-Powered-Attendance-System)** | Face-recognition attendance system using facial embeddings and similarity matching, with student registration, attendance tracking, and unknown-face detection | Python, FastAPI, InsightFace, ArcFace, PostgreSQL, pgvector, ONNX Runtime |
-| **[OptiRoute AI](https://github.com/Shaikh-Saniya/Delivery-route-optimizer)** | Intelligent delivery route optimization platform | JavaScript |
-| **[VitaVoice](https://github.com/Shaikh-Saniya/VitaVoice)** | AI-powered voice health analytics platform that analyses voice patterns with machine learning to surface potential health indicators and insights | JavaScript, ML |
-| **[Maha-Track-AI](https://github.com/Shaikh-Saniya/Maha-Track-AI)** | Civic sanitation response and transparency system | JavaScript |
-| **[3D Racing Dodge Game](https://github.com/Shaikh-Saniya/3D-RACING-DODGE-GAME)** | Real-time 3D arcade dodge racing game built from scratch, developed as a flagship Computer Graphics college project | Three.js, JavaScript ES6, HTML5, CSS3 |
+| **[GridGuard AI](https://github.com/Shaikh-Saniya/GridGuard)** | IoT-based transformer predictive maintenance system using anomaly detection and thermal-stress analysis to identify potential faults early. Includes a live dashboard for transformer health, sensor readings and alerts. | Python, FastAPI, React, PostgreSQL, Docker, IoT Sensors, LSTM Autoencoder |
+| **[MCA21 Risk Intelligence](https://github.com/Shaikh-Saniya/Corporate-fraud-detection-system)** | Graph-based fraud detection system that maps relationships between companies, directors and registered addresses. Uses Louvain community detection to identify potentially coordinated corporate networks. | Python, FastAPI, NetworkX, Louvain Algorithm, React, PostgreSQL |
+| **[SmartDrishti](https://github.com/Shaikh-Saniya/SmartDrishti-AI-Powered-Attendance-System)** | AI-powered face recognition attendance system that matches facial embeddings to identify students, manage attendance records and detect unknown faces. | Python, FastAPI, InsightFace, ArcFace, PostgreSQL, pgvector, ONNX Runtime |
+| **[3D Racing Dodge Game](https://github.com/Shaikh-Saniya/3D-RACING-DODGE-GAME)** | 3D browser-based arcade racing game featuring obstacle avoidance, coin collection, nitro boost, car customization, night and rain modes, and high scores. | Three.js, JavaScript ES6, HTML5, CSS3, Vite |
+| **[Mahavir Gems](https://github.com/Shaikh-Saniya/E-Commerce-Jewelry-with-AR-tryON)** | AR-powered jewellery shopping platform featuring a virtual ring try-on using MediaPipe hand tracking and the phone camera. Includes product search, cart, UPI payments, order tracking, ring size checker and admin dashboard. | Kotlin, Firebase, MediaPipe, JavaScript, HTML, CSS |
 
 <details>
 <summary><b>📦 More projects</b></summary>
@@ -146,10 +144,18 @@ Academically driven, quick to learn, and passionate about turning innovative ide
 
 ## 💼 Experience
 
+**Software Developer** · Nexcore Alliance · *Remote / Mumbai, India · Oct 2026 – Present*
+
+- Contributing to the development and testing of **Rifah**, a social media platform where businesses post advertisements and explore content shared by other businesses.
+- Revamped the frontend of the **Nexcore Alliance B.Voc Admission Platform**, improving its user interface.
+- Performed testing and debugging across both platforms to improve functionality and reliability.
+- **Live Projects:** [Rifah](https://rifahconnect.com/) · [Nexcore Institute](https://nexcoreinstitute.org/)
+
 **Software Developer Intern** · ATOCONN System Labs Pvt. Ltd. · *Remote · Jan 2025 – Jun 2025*
 
-- Developed and enhanced the **WoW Care Smart System** using **Spring Boot** and **Angular**, focusing on feature development and debugging.
-- Collaborated with the real-time client and the security testing team to debug and improve the client website **BEN EXPERT PORTAL SECURITY**.
+- Developed new features and fixed bugs in the **WoW Care Smart System**.
+- Collaborated with the client and security testing team to debug and improve the **BEN EXPERT PORTAL SECURITY** website.
+- **Live Project:** [WoW Care Smart System](https://childcarewow.net/)
 - **Tech:** Angular, Spring Boot
 
 ---
@@ -159,7 +165,11 @@ Academically driven, quick to learn, and passionate about turning innovative ide
 | Qualification | Institution | Duration |
 |---|---|---|
 | **B.Tech in Artificial Intelligence & Data Science** | K. J. Somaiya Institute of Technology, Mumbai | Jun 2025 – Present |
+| **CGPA** | **9.09** | |
 | **Diploma in Computer Engineering** | Government Polytechnic Mumbai | Jul 2022 – 2025 |
+| **Percentage** | **91.92%** | |
+| **Secondary School Certificate (SSC)** | St. Mary's High School, Kalina, Santacruz | 2010 – 2022 |
+| **Percentage** | **85.40%** | |
 
 ---
 
@@ -191,7 +201,7 @@ Academically driven, quick to learn, and passionate about turning innovative ide
 
 ## 🤝 Let's Connect
 
-I'm always happy to talk about AI/ML, backend engineering, and building things that solve real problems. Feel free to reach out at **[saniyashaikh.dev@gmail.com](mailto:saniyashaikh.dev@gmail.com)** or open an issue on any of my repos.
+I'm always happy to connect and discuss AI/ML, backend engineering, computer vision, and building technology-driven solutions. Feel free to reach out at **[saniyashaikh.dev@gmail.com](mailto:saniyashaikh.dev@gmail.com)** or explore my projects on GitHub.
 
 <div align="center">
 
