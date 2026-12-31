@@ -146,16 +146,14 @@ Currently working as a **Software Developer at Nexcore Alliance**, contributing 
 
 **Software Developer** · Nexcore Alliance · *Remote / Mumbai, India · Oct 2026 – Present*
 
-- Contributing to the development and testing of **Rifah**, a social media platform where businesses post advertisements and explore content shared by other businesses.
-- Revamped the frontend of the **Nexcore Alliance B.Voc Admission Platform**, improving its user interface.
+- Contributing to the development and testing of live Websites.
+- Revamped the frontend of the **Admission Platform**, improving its user interface.
 - Performed testing and debugging across both platforms to improve functionality and reliability.
-- **Live Projects:** [Rifah](https://rifahconnect.com/) · [Nexcore Institute](https://nexcoreinstitute.org/)
 
 **Software Developer Intern** · ATOCONN System Labs Pvt. Ltd. · *Remote · Jan 2025 – Jun 2025*
 
-- Developed new features and fixed bugs in the **WoW Care Smart System**.
-- Collaborated with the client and security testing team to debug and improve the **BEN EXPERT PORTAL SECURITY** website.
-- **Live Project:** [WoW Care Smart System](https://childcarewow.net/)
+- Developed new features and fixed bugs in the **Care Smart System**.
+- Collaborated with the client and security testing team to debug and improve the **SECURITY PORTAL** website.
 - **Tech:** Angular, Spring Boot
 
 ---
